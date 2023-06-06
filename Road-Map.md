@@ -14,6 +14,7 @@
 - Replacing react-mic with a better audio capture package. (Possibly with use-whisper or something similar).
 - More natural transcription timing, including the ability to sense pauses (and stop sending to transcription to prevent Whisper from hallucinating text) as well as updating the transcription each time you pause to capture whole sentences at once.
 - ChatGPT streaming mode support to decrease LLM response times.
+- Compiled to EXE for ease of deployment/use by non-coder streamers.
 
 ## Aspirations Farther Out
 
