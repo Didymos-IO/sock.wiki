@@ -19,4 +19,5 @@
 ## Aspirations Farther Out
 
 - An expanded personality trait editor to provide more complex personality traits and responsiveness from the bot.
+- An executable program version of the application.
 - More to come
